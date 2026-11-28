@@ -62,30 +62,6 @@ Story Selection → Scene Breakdown (6–7 scenes) → Character Consistency (Re
 
   8. Editing & Quality Assurance Agent
 
-## Suggested Repository Structure
-
-```
-bob-campana-ai-reels/
-├── README.md
-├── docs/
-│   ├── Workflow_and_Recommendations.pdf
-│   ├── Story1_Beirut_War_Zone_Escape.docx
-│   ├── Story4_Firewalk_with_Tony_Robbins.docx
-│   └── Story9_Restaurant_Rollercoaster.docx
-└── assets/
-    ├── reference/
-    │   └── IMG_5950-edited.jpg
-    └── scenes/
-        ├── story1/
-        ├── story4/
-        └── story9/
-
-```
-
 ## Author
 
 **Lavanya**
-
-* Portfolio: [lavu-create.github.io/Portfolio_Lavanya](https://lavu-create.github.io/Portfolio_Lavanya/)
-
-* GitHub: [@lavu-create](https://github.com/lavu-create)
